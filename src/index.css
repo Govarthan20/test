@@ -1,0 +1,105 @@
+:root {
+  /* CMYK Color Palette - Cyan, Magenta, Yellow, Key (Black) */
+  --primary-color: #00AEEF;
+  /* Cyan */
+  --primary-light: #E0F7FA;
+  --primary-dark: #0077A3;
+
+  --secondary-color: #EC008C;
+  /* Magenta */
+  --secondary-light: #FDE0EF;
+
+  --tertiary-color: #FFF200;
+  /* Yellow */
+  --tertiary-dark: #FFD500;
+
+  --text-primary: #231F20;
+  /* Rich Black */
+  --text-secondary: #58595B;
+  --text-on-brand: #FFFFFF;
+  --text-on-yellow: #231F20;
+
+  --background-color: #F8FDFF;
+  --surface-color: #FFFFFF;
+
+  --error-color: #EF5350;
+
+  /* Catchy Gradients */
+  --gradient-cyan-magenta: linear-gradient(135deg, #00AEEF 0%, #EC008C 100%);
+  --gradient-magenta-yellow: linear-gradient(135deg, #EC008C 0%, #FFF200 100%);
+  --gradient-cmyk: linear-gradient(90deg, #00AEEF, #EC008C, #FFF200);
+
+  /* Elevations/Shadows - Updated with Cyan/Magenta tints */
+  --shadow-sm: 0 4px 12px rgba(0, 174, 239, 0.1);
+  --shadow-md: 0 8px 24px rgba(236, 0, 140, 0.15);
+  --shadow-lg: 0 16px 48px rgba(0, 119, 163, 0.2);
+  --shadow-neon: 0 0 15px rgba(0, 174, 239, 0.5), 0 0 30px rgba(236, 0, 140, 0.3);
+
+  /* Spacing & Radius */
+  --border-radius: 16px;
+  --transition-speed: 0.3s;
+
+  /* Typography */
+  --font-family: 'Poppins', 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color var(--transition-speed);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+button {
+  font-family: var(--font-family);
+  cursor: pointer;
+  border: none;
+  border-radius: var(--border-radius);
+  transition: all var(--transition-speed);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}
